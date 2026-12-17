@@ -31,7 +31,7 @@ jobs:
         run: xcodegen generate
       - name: Build unsigned app
         run: |
-          xcodebuild -project PocketKonata.xcodeproj -scheme PocketKonata -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+          xcodebuild -project PocketKonata.xcodeproj -scheme PocketKonata -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO GENERATE_INFOPLIST_FILE=YES
       - name: Package IPA
         run: |
           mkdir -p Payload
