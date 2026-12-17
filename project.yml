@@ -1,0 +1,35 @@
+name: PocketKonata
+options:
+  bundleIdPrefix: com.pocketkonata
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PocketKonata:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - project.yml
+          - README.md
+          - Build.yml
+          - .github
+          - "*.png"
+          - "*.jpg"
+          - "*.mp3"
+    resources:
+      - KonataIdle.png
+      - KonataTalk.jpg
+      - Burger.jpg
+      - Cola.png
+      - Shower.jpg
+      - konata_voice.mp3
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pocketkonata.app
+        PRODUCT_NAME: Pocket Konata
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_CFBundleDisplayName: Pocket Konata
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
